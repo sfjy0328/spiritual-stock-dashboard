@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T01:38:02.781091+00:00",
+  "as_of": "2026-12-01T09:05:14.360889+00:00",
   "current": {
     "exploration": [
       {
@@ -253,6 +253,14 @@
           {
             "date": "2026-11-27",
             "value": 97.08008898776419
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.27586206896551
+          },
+          {
+            "date": "2026-12-01",
+            "value": 98.83203559510567
           }
         ],
         "availability": [
@@ -318,6 +326,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -1020,6 +1036,24 @@
             "sign_agreement": null,
             "signal_strength": 0.66,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.04094256259204713,
+            "actual_return": 0.04094256259204713,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.03374256259204713,
+            "magnitude_error": 0.03374256259204713,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0072,
+            "sign_agreement": true,
+            "signal_strength": 0.66,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -1168,6 +1202,14 @@
           {
             "date": "2026-11-27",
             "value": 95.14984767711232
+          },
+          {
+            "date": "2026-11-30",
+            "value": 95.14984767711232
+          },
+          {
+            "date": "2026-12-01",
+            "value": 95.16043494675436
           }
         ],
         "availability": [
@@ -1233,6 +1275,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -1935,6 +1985,24 @@
             "sign_agreement": null,
             "signal_strength": 0.81,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.006497129734130318,
+            "actual_return": 0.006497129734130318,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.004702870265869682,
+            "magnitude_error": 0.004702870265869682,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0112,
+            "sign_agreement": true,
+            "signal_strength": 0.81,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -2083,6 +2151,14 @@
           {
             "date": "2026-11-27",
             "value": 95.53752535496957
+          },
+          {
+            "date": "2026-11-30",
+            "value": 99.68125181106926
+          },
+          {
+            "date": "2026-12-01",
+            "value": 100.31874818893074
           }
         ],
         "availability": [
@@ -2148,6 +2224,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -2850,6 +2934,24 @@
             "sign_agreement": null,
             "signal_strength": 0.67,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.15088658414185346,
+            "actual_return": 0.15088658414185346,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.14248658414185347,
+            "magnitude_error": 0.14248658414185347,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0084,
+            "sign_agreement": true,
+            "signal_strength": 0.67,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -2998,6 +3100,14 @@
           {
             "date": "2026-11-27",
             "value": 96.45736623503542
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.14317126801856
+          },
+          {
+            "date": "2026-12-01",
+            "value": 100.17102369899828
           }
         ],
         "availability": [
@@ -3063,6 +3173,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -3765,6 +3883,24 @@
             "sign_agreement": null,
             "signal_strength": 0.76,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.045549193128578865,
+            "actual_return": 0.045549193128578865,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.03354919312857886,
+            "magnitude_error": 0.03354919312857886,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": true,
+            "signal_strength": 0.76,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -3913,6 +4049,14 @@
           {
             "date": "2026-11-27",
             "value": 92.5485648013917
+          },
+          {
+            "date": "2026-11-30",
+            "value": 94.14322992171644
+          },
+          {
+            "date": "2026-12-01",
+            "value": 94.92606552623948
           }
         ],
         "availability": [
@@ -3978,6 +4122,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -4680,6 +4832,24 @@
             "sign_agreement": null,
             "signal_strength": 0.7,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.07374338624338625,
+            "actual_return": 0.07374338624338625,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.06174338624338625,
+            "magnitude_error": 0.06174338624338625,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": true,
+            "signal_strength": 0.7,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -4828,6 +4998,14 @@
           {
             "date": "2026-11-27",
             "value": 88.51798561151078
+          },
+          {
+            "date": "2026-11-30",
+            "value": 87.28057553956833
+          },
+          {
+            "date": "2026-12-01",
+            "value": 87.71223021582733
           }
         ],
         "availability": [
@@ -4893,6 +5071,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -5595,6 +5781,24 @@
             "sign_agreement": null,
             "signal_strength": 0.77,
             "status": "pending"
+          },
+          {
+            "actual_move": -0.016855753646677473,
+            "actual_return": -0.016855753646677473,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.028855753646677473,
+            "magnitude_error": 0.028855753646677473,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": false,
+            "signal_strength": 0.77,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -5743,6 +5947,14 @@
           {
             "date": "2026-11-27",
             "value": 98.57022708158117
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.59826184468741
+          },
+          {
+            "date": "2026-12-01",
+            "value": 97.44883655733109
           }
         ],
         "availability": [
@@ -5808,6 +6020,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -6510,6 +6730,24 @@
             "sign_agreement": null,
             "signal_strength": 0.78,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.053624925104853206,
+            "actual_return": 0.053624925104853206,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.04082492510485321,
+            "magnitude_error": 0.04082492510485321,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0128,
+            "sign_agreement": true,
+            "signal_strength": 0.78,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -6658,6 +6896,14 @@
           {
             "date": "2026-11-27",
             "value": 94.77891156462586
+          },
+          {
+            "date": "2026-11-30",
+            "value": 93.5374149659864
+          },
+          {
+            "date": "2026-12-01",
+            "value": 94.62585034013605
           }
         ],
         "availability": [
@@ -6723,6 +6969,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -7425,6 +7679,24 @@
             "sign_agreement": null,
             "signal_strength": 0.58,
             "status": "pending"
+          },
+          {
+            "actual_move": -0.03610234840518752,
+            "actual_return": -0.03610234840518752,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.044902348405187524,
+            "magnitude_error": 0.044902348405187524,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0088,
+            "sign_agreement": false,
+            "signal_strength": 0.58,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -7573,6 +7845,14 @@
           {
             "date": "2026-11-27",
             "value": 95.04504504504504
+          },
+          {
+            "date": "2026-11-30",
+            "value": 96.17117117117118
+          },
+          {
+            "date": "2026-12-01",
+            "value": 97.7927927927928
           }
         ],
         "availability": [
@@ -7638,6 +7918,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -8340,6 +8628,24 @@
             "sign_agreement": null,
             "signal_strength": 0.64,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.012328117591275486,
+            "actual_return": 0.012328117591275486,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.003528117591275486,
+            "magnitude_error": 0.003528117591275486,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0088,
+            "sign_agreement": true,
+            "signal_strength": 0.64,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -10216,6 +10522,14 @@
             {
               "date": "2026-11-27",
               "value": 95.14984767711232
+            },
+            {
+              "date": "2026-11-30",
+              "value": 95.14984767711232
+            },
+            {
+              "date": "2026-12-01",
+              "value": 95.16043494675436
             }
           ],
           "availability": [
@@ -10281,6 +10595,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -10978,6 +11300,24 @@
               "sign_agreement": null,
               "signal_strength": 0.81,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.006497129734130318,
+              "actual_return": 0.006497129734130318,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": -0.004702870265869682,
+              "magnitude_error": 0.004702870265869682,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0112,
+              "sign_agreement": true,
+              "signal_strength": 0.81,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -11101,6 +11441,14 @@
             {
               "date": "2026-11-27",
               "value": 96.45736623503542
+            },
+            {
+              "date": "2026-11-30",
+              "value": 98.14317126801856
+            },
+            {
+              "date": "2026-12-01",
+              "value": 100.17102369899828
             }
           ],
           "availability": [
@@ -11166,6 +11514,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -11863,6 +12219,24 @@
               "sign_agreement": null,
               "signal_strength": 0.76,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.045549193128578865,
+              "actual_return": 0.045549193128578865,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.03354919312857886,
+              "magnitude_error": 0.03354919312857886,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.012,
+              "sign_agreement": true,
+              "signal_strength": 0.76,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -11986,6 +12360,14 @@
             {
               "date": "2026-11-27",
               "value": 92.5485648013917
+            },
+            {
+              "date": "2026-11-30",
+              "value": 94.14322992171644
+            },
+            {
+              "date": "2026-12-01",
+              "value": 94.92606552623948
             }
           ],
           "availability": [
@@ -12051,6 +12433,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -12748,6 +13138,24 @@
               "sign_agreement": null,
               "signal_strength": 0.7,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.07374338624338625,
+              "actual_return": 0.07374338624338625,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.06174338624338625,
+              "magnitude_error": 0.06174338624338625,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.012,
+              "sign_agreement": true,
+              "signal_strength": 0.7,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -12871,6 +13279,14 @@
             {
               "date": "2026-11-27",
               "value": 88.51798561151078
+            },
+            {
+              "date": "2026-11-30",
+              "value": 87.28057553956833
+            },
+            {
+              "date": "2026-12-01",
+              "value": 87.71223021582733
             }
           ],
           "availability": [
@@ -12936,6 +13352,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -13633,6 +14057,24 @@
               "sign_agreement": null,
               "signal_strength": 0.77,
               "status": "pending"
+            },
+            {
+              "actual_move": -0.016855753646677473,
+              "actual_return": -0.016855753646677473,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": -0.028855753646677473,
+              "magnitude_error": 0.028855753646677473,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.012,
+              "sign_agreement": false,
+              "signal_strength": 0.77,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -13756,6 +14198,14 @@
             {
               "date": "2026-11-27",
               "value": 98.57022708158117
+            },
+            {
+              "date": "2026-11-30",
+              "value": 98.59826184468741
+            },
+            {
+              "date": "2026-12-01",
+              "value": 97.44883655733109
             }
           ],
           "availability": [
@@ -13821,6 +14271,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -14518,6 +14976,24 @@
               "sign_agreement": null,
               "signal_strength": 0.78,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.053624925104853206,
+              "actual_return": 0.053624925104853206,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.04082492510485321,
+              "magnitude_error": 0.04082492510485321,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0128,
+              "sign_agreement": true,
+              "signal_strength": 0.78,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -14641,6 +15117,14 @@
             {
               "date": "2026-11-27",
               "value": 94.77891156462586
+            },
+            {
+              "date": "2026-11-30",
+              "value": 93.5374149659864
+            },
+            {
+              "date": "2026-12-01",
+              "value": 94.62585034013605
             }
           ],
           "availability": [
@@ -14706,6 +15190,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -15403,6 +15895,24 @@
               "sign_agreement": null,
               "signal_strength": 0.58,
               "status": "pending"
+            },
+            {
+              "actual_move": -0.03610234840518752,
+              "actual_return": -0.03610234840518752,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": -0.044902348405187524,
+              "magnitude_error": 0.044902348405187524,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0088,
+              "sign_agreement": false,
+              "signal_strength": 0.58,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -15526,6 +16036,14 @@
             {
               "date": "2026-11-27",
               "value": 95.04504504504504
+            },
+            {
+              "date": "2026-11-30",
+              "value": 96.17117117117118
+            },
+            {
+              "date": "2026-12-01",
+              "value": 97.7927927927928
             }
           ],
           "availability": [
@@ -15591,6 +16109,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -16288,6 +16814,24 @@
               "sign_agreement": null,
               "signal_strength": 0.64,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.012328117591275486,
+              "actual_return": 0.012328117591275486,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.003528117591275486,
+              "magnitude_error": 0.003528117591275486,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0088,
+              "sign_agreement": true,
+              "signal_strength": 0.64,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -17723,6 +18267,14 @@
             {
               "date": "2026-11-27",
               "value": 97.08008898776419
+            },
+            {
+              "date": "2026-11-30",
+              "value": 98.27586206896551
+            },
+            {
+              "date": "2026-12-01",
+              "value": 98.83203559510567
             }
           ],
           "availability": [
@@ -17788,6 +18340,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -18485,6 +19045,24 @@
               "sign_agreement": null,
               "signal_strength": 0.66,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.04094256259204713,
+              "actual_return": 0.04094256259204713,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.03374256259204713,
+              "magnitude_error": 0.03374256259204713,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0072,
+              "sign_agreement": true,
+              "signal_strength": 0.66,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -18608,6 +19186,14 @@
             {
               "date": "2026-11-27",
               "value": 95.53752535496957
+            },
+            {
+              "date": "2026-11-30",
+              "value": 99.68125181106926
+            },
+            {
+              "date": "2026-12-01",
+              "value": 100.31874818893074
             }
           ],
           "availability": [
@@ -18673,6 +19259,14 @@
             },
             {
               "date": "2026-11-27",
+              "status": "available"
+            },
+            {
+              "date": "2026-11-30",
+              "status": "available"
+            },
+            {
+              "date": "2026-12-01",
               "status": "available"
             }
           ],
@@ -19370,6 +19964,24 @@
               "sign_agreement": null,
               "signal_strength": 0.67,
               "status": "pending"
+            },
+            {
+              "actual_move": 0.15088658414185346,
+              "actual_return": 0.15088658414185346,
+              "available_at": "2026-12-01T09:04:35.767721+00:00",
+              "effect_window": {
+                "anchor_session": "2026-11-20",
+                "end_session": "2026-11-30",
+                "start_session": "2026-11-24"
+              },
+              "item_key": "segments/0",
+              "magnitude_difference": 0.14248658414185347,
+              "magnitude_error": 0.14248658414185347,
+              "predicted_direction": "up",
+              "predicted_expected_move": 0.0084,
+              "sign_agreement": true,
+              "signal_strength": 0.67,
+              "status": "scored"
             }
           ],
           "retained_outlooks": [],
@@ -97482,6 +98094,14 @@
           {
             "date": "2026-11-27",
             "value": 97.08008898776419
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.27586206896551
+          },
+          {
+            "date": "2026-12-01",
+            "value": 98.83203559510567
           }
         ],
         "availability": [
@@ -97547,6 +98167,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -98249,6 +98877,24 @@
             "sign_agreement": null,
             "signal_strength": 0.66,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.04094256259204713,
+            "actual_return": 0.04094256259204713,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.03374256259204713,
+            "magnitude_error": 0.03374256259204713,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0072,
+            "sign_agreement": true,
+            "signal_strength": 0.66,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -98402,6 +99048,14 @@
               {
                 "date": "2026-11-27",
                 "value": 97.08008898776419
+              },
+              {
+                "date": "2026-11-30",
+                "value": 98.27586206896551
+              },
+              {
+                "date": "2026-12-01",
+                "value": 98.83203559510567
               }
             ],
             "availability": [
@@ -98467,6 +99121,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -99169,6 +99831,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.66,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.04094256259204713,
+                "actual_return": 0.04094256259204713,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.03374256259204713,
+                "magnitude_error": 0.03374256259204713,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0072,
+                "sign_agreement": true,
+                "signal_strength": 0.66,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -99340,6 +100020,14 @@
           {
             "date": "2026-11-27",
             "value": 95.53752535496957
+          },
+          {
+            "date": "2026-11-30",
+            "value": 99.68125181106926
+          },
+          {
+            "date": "2026-12-01",
+            "value": 100.31874818893074
           }
         ],
         "availability": [
@@ -99405,6 +100093,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -100107,6 +100803,24 @@
             "sign_agreement": null,
             "signal_strength": 0.67,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.15088658414185346,
+            "actual_return": 0.15088658414185346,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.14248658414185347,
+            "magnitude_error": 0.14248658414185347,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0084,
+            "sign_agreement": true,
+            "signal_strength": 0.67,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -100260,6 +100974,14 @@
               {
                 "date": "2026-11-27",
                 "value": 95.53752535496957
+              },
+              {
+                "date": "2026-11-30",
+                "value": 99.68125181106926
+              },
+              {
+                "date": "2026-12-01",
+                "value": 100.31874818893074
               }
             ],
             "availability": [
@@ -100325,6 +101047,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -101027,6 +101757,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.67,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.15088658414185346,
+                "actual_return": 0.15088658414185346,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.14248658414185347,
+                "magnitude_error": 0.14248658414185347,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0084,
+                "sign_agreement": true,
+                "signal_strength": 0.67,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -101198,6 +101946,14 @@
           {
             "date": "2026-11-27",
             "value": 95.14984767711232
+          },
+          {
+            "date": "2026-11-30",
+            "value": 95.14984767711232
+          },
+          {
+            "date": "2026-12-01",
+            "value": 95.16043494675436
           }
         ],
         "availability": [
@@ -101263,6 +102019,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -101965,6 +102729,24 @@
             "sign_agreement": null,
             "signal_strength": 0.81,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.006497129734130318,
+            "actual_return": 0.006497129734130318,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.004702870265869682,
+            "magnitude_error": 0.004702870265869682,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0112,
+            "sign_agreement": true,
+            "signal_strength": 0.81,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -102118,6 +102900,14 @@
               {
                 "date": "2026-11-27",
                 "value": 95.14984767711232
+              },
+              {
+                "date": "2026-11-30",
+                "value": 95.14984767711232
+              },
+              {
+                "date": "2026-12-01",
+                "value": 95.16043494675436
               }
             ],
             "availability": [
@@ -102183,6 +102973,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -102885,6 +103683,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.81,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.006497129734130318,
+                "actual_return": 0.006497129734130318,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": -0.004702870265869682,
+                "magnitude_error": 0.004702870265869682,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0112,
+                "sign_agreement": true,
+                "signal_strength": 0.81,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -103069,6 +103885,14 @@
           {
             "date": "2026-11-27",
             "value": 96.45736623503542
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.14317126801856
+          },
+          {
+            "date": "2026-12-01",
+            "value": 100.17102369899828
           }
         ],
         "availability": [
@@ -103134,6 +103958,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -103836,6 +104668,24 @@
             "sign_agreement": null,
             "signal_strength": 0.76,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.045549193128578865,
+            "actual_return": 0.045549193128578865,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.03354919312857886,
+            "magnitude_error": 0.03354919312857886,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": true,
+            "signal_strength": 0.76,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -103989,6 +104839,14 @@
               {
                 "date": "2026-11-27",
                 "value": 96.45736623503542
+              },
+              {
+                "date": "2026-11-30",
+                "value": 98.14317126801856
+              },
+              {
+                "date": "2026-12-01",
+                "value": 100.17102369899828
               }
             ],
             "availability": [
@@ -104054,6 +104912,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -104756,6 +105622,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.76,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.045549193128578865,
+                "actual_return": 0.045549193128578865,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.03354919312857886,
+                "magnitude_error": 0.03354919312857886,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.012,
+                "sign_agreement": true,
+                "signal_strength": 0.76,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -104940,6 +105824,14 @@
           {
             "date": "2026-11-27",
             "value": 92.5485648013917
+          },
+          {
+            "date": "2026-11-30",
+            "value": 94.14322992171644
+          },
+          {
+            "date": "2026-12-01",
+            "value": 94.92606552623948
           }
         ],
         "availability": [
@@ -105005,6 +105897,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -105707,6 +106607,24 @@
             "sign_agreement": null,
             "signal_strength": 0.7,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.07374338624338625,
+            "actual_return": 0.07374338624338625,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.06174338624338625,
+            "magnitude_error": 0.06174338624338625,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": true,
+            "signal_strength": 0.7,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -105860,6 +106778,14 @@
               {
                 "date": "2026-11-27",
                 "value": 92.5485648013917
+              },
+              {
+                "date": "2026-11-30",
+                "value": 94.14322992171644
+              },
+              {
+                "date": "2026-12-01",
+                "value": 94.92606552623948
               }
             ],
             "availability": [
@@ -105925,6 +106851,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -106627,6 +107561,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.7,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.07374338624338625,
+                "actual_return": 0.07374338624338625,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.06174338624338625,
+                "magnitude_error": 0.06174338624338625,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.012,
+                "sign_agreement": true,
+                "signal_strength": 0.7,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -106811,6 +107763,14 @@
           {
             "date": "2026-11-27",
             "value": 88.51798561151078
+          },
+          {
+            "date": "2026-11-30",
+            "value": 87.28057553956833
+          },
+          {
+            "date": "2026-12-01",
+            "value": 87.71223021582733
           }
         ],
         "availability": [
@@ -106876,6 +107836,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -107578,6 +108546,24 @@
             "sign_agreement": null,
             "signal_strength": 0.77,
             "status": "pending"
+          },
+          {
+            "actual_move": -0.016855753646677473,
+            "actual_return": -0.016855753646677473,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.028855753646677473,
+            "magnitude_error": 0.028855753646677473,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.012,
+            "sign_agreement": false,
+            "signal_strength": 0.77,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -107731,6 +108717,14 @@
               {
                 "date": "2026-11-27",
                 "value": 88.51798561151078
+              },
+              {
+                "date": "2026-11-30",
+                "value": 87.28057553956833
+              },
+              {
+                "date": "2026-12-01",
+                "value": 87.71223021582733
               }
             ],
             "availability": [
@@ -107796,6 +108790,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -108498,6 +109500,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.77,
                 "status": "pending"
+              },
+              {
+                "actual_move": -0.016855753646677473,
+                "actual_return": -0.016855753646677473,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": -0.028855753646677473,
+                "magnitude_error": 0.028855753646677473,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.012,
+                "sign_agreement": false,
+                "signal_strength": 0.77,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -108682,6 +109702,14 @@
           {
             "date": "2026-11-27",
             "value": 98.57022708158117
+          },
+          {
+            "date": "2026-11-30",
+            "value": 98.59826184468741
+          },
+          {
+            "date": "2026-12-01",
+            "value": 97.44883655733109
           }
         ],
         "availability": [
@@ -108747,6 +109775,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -109449,6 +110485,24 @@
             "sign_agreement": null,
             "signal_strength": 0.78,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.053624925104853206,
+            "actual_return": 0.053624925104853206,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.04082492510485321,
+            "magnitude_error": 0.04082492510485321,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0128,
+            "sign_agreement": true,
+            "signal_strength": 0.78,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -109602,6 +110656,14 @@
               {
                 "date": "2026-11-27",
                 "value": 98.57022708158117
+              },
+              {
+                "date": "2026-11-30",
+                "value": 98.59826184468741
+              },
+              {
+                "date": "2026-12-01",
+                "value": 97.44883655733109
               }
             ],
             "availability": [
@@ -109667,6 +110729,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -110369,6 +111439,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.78,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.053624925104853206,
+                "actual_return": 0.053624925104853206,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.04082492510485321,
+                "magnitude_error": 0.04082492510485321,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0128,
+                "sign_agreement": true,
+                "signal_strength": 0.78,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -110553,6 +111641,14 @@
           {
             "date": "2026-11-27",
             "value": 94.77891156462586
+          },
+          {
+            "date": "2026-11-30",
+            "value": 93.5374149659864
+          },
+          {
+            "date": "2026-12-01",
+            "value": 94.62585034013605
           }
         ],
         "availability": [
@@ -110618,6 +111714,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -111320,6 +112424,24 @@
             "sign_agreement": null,
             "signal_strength": 0.58,
             "status": "pending"
+          },
+          {
+            "actual_move": -0.03610234840518752,
+            "actual_return": -0.03610234840518752,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": -0.044902348405187524,
+            "magnitude_error": 0.044902348405187524,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0088,
+            "sign_agreement": false,
+            "signal_strength": 0.58,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -111473,6 +112595,14 @@
               {
                 "date": "2026-11-27",
                 "value": 94.77891156462586
+              },
+              {
+                "date": "2026-11-30",
+                "value": 93.5374149659864
+              },
+              {
+                "date": "2026-12-01",
+                "value": 94.62585034013605
               }
             ],
             "availability": [
@@ -111538,6 +112668,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -112240,6 +113378,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.58,
                 "status": "pending"
+              },
+              {
+                "actual_move": -0.03610234840518752,
+                "actual_return": -0.03610234840518752,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": -0.044902348405187524,
+                "magnitude_error": 0.044902348405187524,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0088,
+                "sign_agreement": false,
+                "signal_strength": 0.58,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
@@ -112424,6 +113580,14 @@
           {
             "date": "2026-11-27",
             "value": 95.04504504504504
+          },
+          {
+            "date": "2026-11-30",
+            "value": 96.17117117117118
+          },
+          {
+            "date": "2026-12-01",
+            "value": 97.7927927927928
           }
         ],
         "availability": [
@@ -112489,6 +113653,14 @@
           },
           {
             "date": "2026-11-27",
+            "status": "available"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "available"
+          },
+          {
+            "date": "2026-12-01",
             "status": "available"
           }
         ],
@@ -113191,6 +114363,24 @@
             "sign_agreement": null,
             "signal_strength": 0.64,
             "status": "pending"
+          },
+          {
+            "actual_move": 0.012328117591275486,
+            "actual_return": 0.012328117591275486,
+            "available_at": "2026-12-01T09:04:35.767721+00:00",
+            "effect_window": {
+              "anchor_session": "2026-11-20",
+              "end_session": "2026-11-30",
+              "start_session": "2026-11-24"
+            },
+            "item_key": "segments/0",
+            "magnitude_difference": 0.003528117591275486,
+            "magnitude_error": 0.003528117591275486,
+            "predicted_direction": "up",
+            "predicted_expected_move": 0.0088,
+            "sign_agreement": true,
+            "signal_strength": 0.64,
+            "status": "scored"
           }
         ],
         "retained_outlooks": [],
@@ -113344,6 +114534,14 @@
               {
                 "date": "2026-11-27",
                 "value": 95.04504504504504
+              },
+              {
+                "date": "2026-11-30",
+                "value": 96.17117117117118
+              },
+              {
+                "date": "2026-12-01",
+                "value": 97.7927927927928
               }
             ],
             "availability": [
@@ -113409,6 +114607,14 @@
               },
               {
                 "date": "2026-11-27",
+                "status": "available"
+              },
+              {
+                "date": "2026-11-30",
+                "status": "available"
+              },
+              {
+                "date": "2026-12-01",
                 "status": "available"
               }
             ],
@@ -114111,6 +115317,24 @@
                 "sign_agreement": null,
                 "signal_strength": 0.64,
                 "status": "pending"
+              },
+              {
+                "actual_move": 0.012328117591275486,
+                "actual_return": 0.012328117591275486,
+                "available_at": "2026-12-01T09:04:35.767721+00:00",
+                "effect_window": {
+                  "anchor_session": "2026-11-20",
+                  "end_session": "2026-11-30",
+                  "start_session": "2026-11-24"
+                },
+                "item_key": "segments/0",
+                "magnitude_difference": 0.003528117591275486,
+                "magnitude_error": 0.003528117591275486,
+                "predicted_direction": "up",
+                "predicted_expected_move": 0.0088,
+                "sign_agreement": true,
+                "signal_strength": 0.64,
+                "status": "scored"
               }
             ],
             "retained_outlooks": [],
