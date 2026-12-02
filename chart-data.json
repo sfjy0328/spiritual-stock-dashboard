@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T09:05:14.360889+00:00",
+  "as_of": "2026-12-02T15:46:22.416996+00:00",
   "current": {
     "exploration": [
       {
@@ -261,6 +261,10 @@
           {
             "date": "2026-12-01",
             "value": 98.83203559510567
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -335,6 +339,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -1210,6 +1218,10 @@
           {
             "date": "2026-12-01",
             "value": 95.16043494675436
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -1284,6 +1296,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -2159,6 +2175,10 @@
           {
             "date": "2026-12-01",
             "value": 100.31874818893074
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -2233,6 +2253,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -3108,6 +3132,10 @@
           {
             "date": "2026-12-01",
             "value": 100.17102369899828
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -3182,6 +3210,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -4057,6 +4089,10 @@
           {
             "date": "2026-12-01",
             "value": 94.92606552623948
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -4131,6 +4167,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -5006,6 +5046,10 @@
           {
             "date": "2026-12-01",
             "value": 87.71223021582733
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -5080,6 +5124,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -5955,6 +6003,10 @@
           {
             "date": "2026-12-01",
             "value": 97.44883655733109
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -6029,6 +6081,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -6904,6 +6960,10 @@
           {
             "date": "2026-12-01",
             "value": 94.62585034013605
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -6978,6 +7038,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -7853,6 +7917,10 @@
           {
             "date": "2026-12-01",
             "value": 97.7927927927928
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -7927,6 +7995,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -10530,6 +10602,10 @@
             {
               "date": "2026-12-01",
               "value": 95.16043494675436
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -10604,6 +10680,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -11449,6 +11529,10 @@
             {
               "date": "2026-12-01",
               "value": 100.17102369899828
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -11523,6 +11607,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -12368,6 +12456,10 @@
             {
               "date": "2026-12-01",
               "value": 94.92606552623948
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -12442,6 +12534,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -13287,6 +13383,10 @@
             {
               "date": "2026-12-01",
               "value": 87.71223021582733
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -13361,6 +13461,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -14206,6 +14310,10 @@
             {
               "date": "2026-12-01",
               "value": 97.44883655733109
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -14280,6 +14388,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -15125,6 +15237,10 @@
             {
               "date": "2026-12-01",
               "value": 94.62585034013605
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -15199,6 +15315,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -16044,6 +16164,10 @@
             {
               "date": "2026-12-01",
               "value": 97.7927927927928
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -16118,6 +16242,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -18275,6 +18403,10 @@
             {
               "date": "2026-12-01",
               "value": 98.83203559510567
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -18349,6 +18481,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -19194,6 +19330,10 @@
             {
               "date": "2026-12-01",
               "value": 100.31874818893074
+            },
+            {
+              "date": "2026-12-02",
+              "value": null
             }
           ],
           "availability": [
@@ -19268,6 +19408,10 @@
             {
               "date": "2026-12-01",
               "status": "available"
+            },
+            {
+              "date": "2026-12-02",
+              "status": "pending"
             }
           ],
           "basis": "price_return",
@@ -98102,6 +98246,10 @@
           {
             "date": "2026-12-01",
             "value": 98.83203559510567
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -98176,6 +98324,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -99056,6 +99208,10 @@
               {
                 "date": "2026-12-01",
                 "value": 98.83203559510567
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -99130,6 +99286,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -100028,6 +100188,10 @@
           {
             "date": "2026-12-01",
             "value": 100.31874818893074
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -100102,6 +100266,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -100982,6 +101150,10 @@
               {
                 "date": "2026-12-01",
                 "value": 100.31874818893074
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -101056,6 +101228,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -101954,6 +102130,10 @@
           {
             "date": "2026-12-01",
             "value": 95.16043494675436
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -102028,6 +102208,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -102908,6 +103092,10 @@
               {
                 "date": "2026-12-01",
                 "value": 95.16043494675436
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -102982,6 +103170,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -103893,6 +104085,10 @@
           {
             "date": "2026-12-01",
             "value": 100.17102369899828
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -103967,6 +104163,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -104847,6 +105047,10 @@
               {
                 "date": "2026-12-01",
                 "value": 100.17102369899828
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -104921,6 +105125,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -105832,6 +106040,10 @@
           {
             "date": "2026-12-01",
             "value": 94.92606552623948
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -105906,6 +106118,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -106786,6 +107002,10 @@
               {
                 "date": "2026-12-01",
                 "value": 94.92606552623948
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -106860,6 +107080,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -107771,6 +107995,10 @@
           {
             "date": "2026-12-01",
             "value": 87.71223021582733
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -107845,6 +108073,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -108725,6 +108957,10 @@
               {
                 "date": "2026-12-01",
                 "value": 87.71223021582733
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -108799,6 +109035,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -109710,6 +109950,10 @@
           {
             "date": "2026-12-01",
             "value": 97.44883655733109
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -109784,6 +110028,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -110664,6 +110912,10 @@
               {
                 "date": "2026-12-01",
                 "value": 97.44883655733109
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -110738,6 +110990,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -111649,6 +111905,10 @@
           {
             "date": "2026-12-01",
             "value": 94.62585034013605
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -111723,6 +111983,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -112603,6 +112867,10 @@
               {
                 "date": "2026-12-01",
                 "value": 94.62585034013605
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -112677,6 +112945,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
@@ -113588,6 +113860,10 @@
           {
             "date": "2026-12-01",
             "value": 97.7927927927928
+          },
+          {
+            "date": "2026-12-02",
+            "value": null
           }
         ],
         "availability": [
@@ -113662,6 +113938,10 @@
           {
             "date": "2026-12-01",
             "status": "available"
+          },
+          {
+            "date": "2026-12-02",
+            "status": "pending"
           }
         ],
         "basis": "price_return",
@@ -114542,6 +114822,10 @@
               {
                 "date": "2026-12-01",
                 "value": 97.7927927927928
+              },
+              {
+                "date": "2026-12-02",
+                "value": null
               }
             ],
             "availability": [
@@ -114616,6 +114900,10 @@
               {
                 "date": "2026-12-01",
                 "status": "available"
+              },
+              {
+                "date": "2026-12-02",
+                "status": "pending"
               }
             ],
             "basis": "price_return",
